@@ -1,6 +1,7 @@
 # Books
 
- A books collection, to enable quick downloads from remote PCs, powered by Rising Flare community
+ A books collection, to enable quick downloads from remote PCs, powered by Rising Flare community.
+
 
 ### [CSE 3](./CSE%203)
 
